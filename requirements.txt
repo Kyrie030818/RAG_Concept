@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langchain-community
+beautifulsoup4
+chromadb
+tiktoken
+pandas
+numpy
+pydantic
+scikit-learn
+sentence-transformers
